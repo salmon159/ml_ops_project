@@ -132,7 +132,7 @@ with mlflow.start_run():
     })
 
     # Save the model locally
-    model_path = "best_Tourism_Prediction_model_v1.joblib"
+    model_path = "MLOps_Tourism_Prediction_model_v1.joblib"
     joblib.dump(best_model, model_path)
 
     # Log the model artifact
@@ -154,8 +154,8 @@ with mlflow.start_run():
 
     # create_repo("churn-model", repo_type="model", private=False)
     api.upload_file(
-        path_or_fileobj="best_Tourism_Prediction_model_v1.joblib",
-        path_in_repo="best_Tourism_Prediction_model_v1.joblib",
+        path_or_fileobj="MLOps_Tourism_Prediction_model_v1.joblib",
+        path_in_repo="MLOps_Tourism_Prediction_model_v1.joblib",
         repo_id=repo_id,
         repo_type=repo_type,
     )
